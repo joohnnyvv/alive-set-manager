@@ -100,28 +100,28 @@
     "express": "^5.3.0",
     "qr-code-styling": "^1.9.2",
     "semver": "7.8.6",
-    "solid-js": "^1.9.19",
-    "ws": "^8.23.0"
+    "solid-js": "^2.0.4",
+    "ws": "^8.23.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@fontsource/dm-mono": "5.3.0",
     "@fontsource/dm-sans": "5.3.0",
     "@fontsource/dm-serif-display": "5.3.0",
     "@playwright/test": "1.65.1",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/semver": "7.8.0",
     "@types/ws": "^8.18.2",
     "concurrently": "^10.0.7",
-    "electron": "45.3.2",
+    "electron": "45.5.0",
     "electron-builder": "26.18.0",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "vite-plugin-solid": "^2.11.16"
+    "vite": "^8.4.0",
+    "vite-plugin-solid": "^2.11.17"
   },
   "engines": {
     "node": ">=24 <25"
